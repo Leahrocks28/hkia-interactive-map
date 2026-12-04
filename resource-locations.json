@@ -1,0 +1,322 @@
+[
+  {
+    "name": "Coconut",
+    "island": "Friendship Island",
+    "area": "Seaside Resort; Spooky Swamp beaches; Gemstone Mountain beaches and Oasis",
+    "daily": 29,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Lotus Blossom",
+    "island": "Friendship Island",
+    "area": "Seaside Resort; Spooky Swamp",
+    "daily": 14,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Pineapple",
+    "island": "Friendship Island",
+    "area": "Seaside Resort",
+    "daily": 9,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Rubber",
+    "island": "Friendship Island",
+    "area": "Seaside Resort",
+    "daily": 7,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Sand Dollar",
+    "island": "Friendship Island",
+    "area": "Seaside Resort and beaches around Friendship Island",
+    "daily": 50,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Stick",
+    "island": "Friendship Island",
+    "area": "Seaside Resort; Deadwood Forest (Gemstone Mountain); Snow Village (Icy Peak)",
+    "daily": 37,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Apple",
+    "island": "Friendship Island",
+    "area": "Spooky Swamp",
+    "daily": 7,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Pumpkin",
+    "island": "Friendship Island",
+    "area": "Spooky Swamp (Pumpkin Patch)",
+    "daily": 7,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Spinip",
+    "island": "Friendship Island",
+    "area": "Spooky Swamp",
+    "daily": 12,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Cinna Bloom",
+    "island": "Friendship Island",
+    "area": "Mount Hothead and Red Hot Ruins",
+    "daily": 7,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Magma Bloom",
+    "island": "Friendship Island",
+    "area": "Mount Hothead",
+    "daily": 7,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Obsidian Shard",
+    "island": "Friendship Island",
+    "area": "Mount Hothead",
+    "daily": 50,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Toasted Almond",
+    "island": "Friendship Island",
+    "area": "Mount Hothead",
+    "daily": 15,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Shiny",
+    "island": "Friendship Island",
+    "area": "Gemstone Mountain",
+    "daily": 50,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Snowcicle",
+    "island": "Friendship Island",
+    "area": "Icy Peak",
+    "daily": 15,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Pollen Puff",
+    "island": "Merry Meadow",
+    "area": "Merry Meadow",
+    "daily": 50,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Sakura",
+    "island": "Merry Meadow",
+    "area": "Merry Meadow: Fields and Gazebo",
+    "daily": 22,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Seed",
+    "island": "Merry Meadow",
+    "area": "Merry Meadow",
+    "daily": 24,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Worm Tail",
+    "island": "Merry Meadow",
+    "area": "Merry Meadow: Plaza and above",
+    "daily": 14,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Sugar Cube",
+    "island": "Merry Meadow",
+    "area": "Tea Garden",
+    "daily": 20,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Tea Sachet",
+    "island": "Merry Meadow",
+    "area": "Tea Garden",
+    "daily": 20,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Moon Cheese",
+    "island": "Cloud Island",
+    "area": "Cloud Island (11); The Moon (5)",
+    "daily": 16,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Seaweed",
+    "island": "City Town",
+    "area": "Sewers",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Rainbow Beam",
+    "island": "City Town",
+    "area": "City Town; after Rainfall",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Apple",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Cherry",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Dragonfruit",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Grapes",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Kiwi",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Lemon",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Lime",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Lychee",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Mango",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Orange",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Peach",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Pear",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Plum",
+    "island": "City Town",
+    "area": "Orchard",
+    "daily": 3,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Soy Sauce",
+    "island": "City Town",
+    "area": "Sashimi Spire (3rd upgrade)",
+    "daily": 5,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Wasabi",
+    "island": "City Town",
+    "area": "Sashimi Spire (4th upgrade)",
+    "daily": 5,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  },
+  {
+    "name": "Ginger",
+    "island": "City Town",
+    "area": "Sashimi Spire (5th upgrade)",
+    "daily": 5,
+    "precision": "region-only",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources"
+  }
+]
