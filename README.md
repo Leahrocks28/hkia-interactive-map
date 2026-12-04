@@ -25,14 +25,19 @@ Fan-made interactive map and material checklist for **Hello Kitty Island Adventu
 
 ## Data accuracy
 
-The material picker is a *starter catalog* of 18 likely collectible materials, **not yet an exhaustive list**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. No coordinates have been fabricated: the shared `markers.json` is currently `[]`.
+The material picker includes a starter catalog plus 40 sourced resource-by-region entries from `resource-locations.json`. Some names overlap across islands, and the guide is **not yet exhaustive**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. No coordinates have been fabricated: the shared `markers.json` is currently `[]`.
 
 Reference: [Official wiki — Materials](https://hellokittyislandadventure.wiki.gg/wiki/Materials) and [Game Mechanics](https://hellokittyislandadventure.wiki.gg/wiki/Game_Mechanics). Materials can accumulate for up to three days. Daily reset is based on the game's Mountain Time clock.
 
 ## Repository layout
 
 - `index.html` — complete frontend
+- `resource-locations.json` — sourced regional resource guide (40 entries with daily totals; **not** per-pickup coordinates)
 - `markers.json` — shared public marker coordinates
 - `maps/*.png` — island map images
 
 This is an unofficial fan project. Game artwork belongs to its respective owners. Check permissions and licensing before redistributing assets.
+
+## Coordinate research status (2026-12-05)
+
+Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. Therefore `markers.json` remains empty until pins can be aligned and checked — no invented exact locations.
