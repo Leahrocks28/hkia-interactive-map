@@ -386,5 +386,15 @@
     "precision": "image-aligned-candidates",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Trash",
     "mappingStatus": "24 candidate pickup locations transferred from user-supplied annotated map; not in-game verified"
+  },
+  {
+    "name": "Chocolate Coin",
+    "island": "Friendship Island",
+    "area": "Rainbow Reef — Sunken Ship",
+    "daily": null,
+    "precision": "image-aligned-candidates",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Chocolate_Coin",
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Chocolate_Coin",
+    "mappingStatus": "17 candidate pickup positions from screenshot; not in-game verified"
   }
 ]
