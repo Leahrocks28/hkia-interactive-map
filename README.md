@@ -144,3 +144,14 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Coconut sites are flagged `historical-map-unverified`, representing approximate candidate pickup locations rather than confirmed daily spawns.
 - Coconut now has an in-game item icon loaded from Wiki where available, with emoji fallback.
 - Current shared marker database total: **272** candidate pins across 12 material types.
+
+## Sand Dollar detailed maps (2026-12-05)
+
+- Four annotated maps supplied by the user: Seaside Resort (1788×1094), Spooky Swamp (800×1016), Gemstone Mountain (1024×913), and Mount Hothead (800×851).
+- **87 approximate candidate pickups** added: 53 Resort, 13 Swamp, 13 Gemstone Mountain and 8 Mount Hothead.
+- Resort markers were mainly located via the consistent dark-outline item-pin silhouette; other region markers were manually identified.
+- Resort, Swamp and Gemstone Mountain screenshots were matched to previous material screenshots using SIFT + RANSAC and then transformed to normalized Friendship Island coordinates.
+- **Mount Hothead** used a more approximate intermediate alignment through the 2024 composite fan map. These eight candidate positions deserve extra manual verification.
+- All entries use `wiki-sand-dollar-2026-*` IDs with `verification: historical-map-unverified`. These are potential places to collect, **not** a count of items guaranteed to appear on a given day. Existing pins remain untouched.
+- The item icon attempts to load `Sand Dollar.png` from the official Wiki with emoji fallback.
+- Updated shared marker count: **359** across 13 named materials.
