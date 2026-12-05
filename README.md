@@ -71,10 +71,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Pins use IDs `wiki-pineapple-2026-resort-*` and `verification: historical-map-unverified` because image alignment is not direct in-game confirmation.
 - Published database now has 59 total candidate pins: 13 Apple, 39 Stick, 7 Pineapple.
 
-## Trash image alignment (2026-12-05)
+## Seashell image alignment (2026-12-05)
 
-- Source: user-supplied annotated Trash screenshot, 1024 × 947 px, showing underwater pickups in Rainbow Reef.
+- Source: user-supplied annotated Seashell screenshot, 1024 × 947 px, showing underwater pickups in Rainbow Reef.
 - Detected 54 high-confidence blue circular pickup symbols from the screenshot. The image contains additional small symbols, but uncertain detections were excluded; this is a partial extraction, not a complete census.
 - SIFT/RANSAC alignment against the Seaside Resort Stick image yielded 143 inliers; affine mapping to the overall Friendship Island crop used the existing Stick alignment.
-- All 54 points are `historical-map-unverified`, with IDs `wiki-trash-2026-reef-*`. Their positions are estimates based on a map illustration, not confirmed in-game spawns.
-- Published marker database: 13 Apple + 39 Stick + 7 Pineapple + 54 Trash = **113 total** candidate markers.
+- All 54 points are `historical-map-unverified`, with IDs `wiki-seashell-2026-reef-*`. Their positions are estimates based on a map illustration, not confirmed in-game spawns.
+- Published marker database: 13 Apple + 39 Stick + 7 Pineapple + 54 Seashell = **113 total** candidate markers.
