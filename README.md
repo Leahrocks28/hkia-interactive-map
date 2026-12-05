@@ -122,3 +122,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Screenshots were independently aligned against the existing Friendship Island overview crop (813×626 pixels) with SIFT/RANSAC full affine transforms, incorporating distinct horizontal and vertical scales. Landmark alignment was inspected using overlays before marker upload.
 - 20 published records use IDs `wiki-lotus-blossom-2026-resort-*` and `wiki-lotus-blossom-2026-swamp-*`, with `verification: historical-map-unverified`. They indicate candidate locations and should not be read as a guaranteed daily quantity.
 - The marker database now contains **227 candidate pins** across 10 named materials.
+
+## Rubber screenshot alignment (2026-12-05)
+
+- 12 candidate Rubber pickup points in Seaside Resort extracted from the user-supplied 1186×616 annotated image.
+- The image was registered against the previously supplied Lotus Blossom Seaside Resort screenshot with 2696 SIFT/RANSAC inlier feature matches. The resulting near-identity transform (approximately -6 px horizontally and +16 px vertically) was composed with the established Lotus-to-Friendship Island overview affine matrix.
+- All 12 points were visually checked against the island overview; they remain `historical-map-unverified` candidate spots, not guaranteed spawns each day.
+- Candidate marker count: **239** across 11 materials.
