@@ -108,3 +108,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - SIFT/RANSAC alignment against the previously supplied Seashell map screenshot yielded 2948 inlier matches, then its established alignment through the Stick screenshot to the overall Friendship Island crop was applied.
 - Candidate centers were checked visually against the overview. Records `wiki-starfish-2026-reef-*` use `verification: historical-map-unverified`, not guaranteed daily availability.
 - Shared marker database now contains **187 candidate markers**: 13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin, 21 Starfish.
+
+## Coral Milk (2026-12-05)
+
+- 20 Coral Milk candidate pickups manually identified in the user-supplied annotated 1024×943 Rainbow Reef image.
+- SIFT/RANSAC alignment against the previously supplied Seashell map screenshot gave 238 inlier matches, with an approximately 1.0804× scale; the established Seashell → Stick → Friendship Island overview matrices were applied to normalize the coordinates.
+- Coordinates were previewed against the island overview before publication. Entries `wiki-coral-milk-2026-reef-*` remain `historical-map-unverified`, not guaranteed daily spawns.
+- The shared marker database now contains **207 candidate pins**: 13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin, 21 Starfish, and 20 Coral Milk.
