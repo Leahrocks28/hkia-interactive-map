@@ -44,7 +44,7 @@ Public sources such as the [Wiki Materials list](https://hellokittyislandadventu
 
 ## Historical pins and verification
 
-Unverified candidate locations are hidden by default. Check **Show unverified map pins** to review them; they are not reliable daily-spawn guarantees. In editor mode, drag a location if needed and use **Confirm in game** to change its local verification flag after direct observation. This confirmation is local only until you export and publish your marker JSON. The 13 Apple locations remain **unverified** in the shared database, pending current-game verification.
+Unverified source-map candidate locations are visible by default. Toggle **Show source-map candidate pins** to review them; they are not reliable daily-spawn guarantees. In editor mode, drag a location if needed and use **Confirm in game** to change its local verification flag after direct observation. This confirmation is local only until you export and publish your marker JSON. The 13 Apple locations remain **unverified** in the shared database, pending current-game verification.
 
 ## Detailed Wiki Apple image alignment (2026-12-05)
 
@@ -54,3 +54,12 @@ Unverified candidate locations are hidden by default. Check **Show unverified ma
 - 13 candidates added. These denote *possible spawn sites*, not the daily total (the Wiki lists 7/day for Apple).
 - Previous `guide2024-apple-*` records are removed from local browser data on the next sync unless individually marked confirmed; those records were based on a misaligned map.
 - The regional guide `resource-locations.json` now links to per-material reference pages where found, but other materials have not yet been individually georeferenced.
+
+## Stick screenshot coordinates (2026-12-05)
+
+- **22 Seaside Resort candidate pickup locations** mapped from the first user-supplied Stick image (1128×660 px).
+- **17 south Gemstone Mountain candidate pickup locations** mapped from the second user-supplied Stick image (1168×544 px).
+- Both screenshots were registered to the 813×625 overview crop of Friendship Island using SIFT feature matches and RANSAC affine alignment. The resulting points were checked visually against the overview.
+- 39 candidate sites are available as `wiki-stick-2026-*` records in `markers.json`, tagged `historical-map-unverified`. They are approximate and must not be interpreted as 39 guaranteed daily spawns.
+- The prior 13 Apple candidate locations are preserved. Total published candidate pins: 52.
+- Stick source detail: screenshots supplied by the user; [Wiki Stick article](https://hellokittyislandadventure.wiki.gg/wiki/Stick).
