@@ -86,3 +86,11 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Records are `wiki-box-clam-2026-reef-*` with `verification: historical-map-unverified`, because the positions are screenshot-derived rather than confirmed in game.
 - Daily quantity is intentionally unspecified in the regional guide until it can be verified.
 - Shared marker database now contains 125 total candidate points (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam).
+
+## Trash red-ring map (2026-12-05)
+
+- **24 Trash candidate locations** in Rainbow Reef mapped from the user's 1024×860 annotated screenshot.
+- Detected red ring centers with red-color segmentation and circle detection; registered the image against the Seashell screenshot via SIFT/RANSAC (61 affine inliers) and used the existing overview alignment to calculate normalized map coordinates.
+- Source-map candidate locations are tagged `historical-map-unverified`, not guaranteed daily spawn sites.
+- Trash is **distinct from Seashell**, which remains 54 candidate points.
+- Published marker database: 149 candidate pins total (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash).
