@@ -13,9 +13,10 @@
     "island": "Friendship Island",
     "area": "Seaside Resort; Spooky Swamp",
     "daily": 14,
-    "precision": "region-only",
+    "precision": "image-aligned-candidates",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources",
-    "mappingStatus": "regional location only; point coordinates not verified"
+    "mappingStatus": "20 screenshot-aligned candidate locations (5 Resort, 15 Swamp); not yet confirmed in-game",
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Lotus_Blossom"
   },
   {
     "name": "Pineapple",
