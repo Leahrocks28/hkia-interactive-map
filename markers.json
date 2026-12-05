@@ -1,1 +1,86 @@
-[]
+[
+  {
+    "id": "guide2024-apple-01",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.7646,
+    "y": 0.3363,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-02",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.7885,
+    "y": 0.3231,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-03",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.8544,
+    "y": 0.2972,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-04",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.8862,
+    "y": 0.3264,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-05",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.8066,
+    "y": 0.2683,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-06",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.8337,
+    "y": 0.2319,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  },
+  {
+    "id": "guide2024-apple-07",
+    "island": "Friendship Island",
+    "name": "Apple",
+    "kind": "daily",
+    "x": 0.8958,
+    "y": 0.2266,
+    "verification": "historical-map-unverified",
+    "source": "https://gamemappers.com/all-material-locations-in-hello-kitty-island-adventure/",
+    "sourceYear": 2024,
+    "notes": "Approximate position transferred from the 2024 Hachi / @lsonus materials map, using screenshot-to-image alignment; may differ from today's in-game spawn."
+  }
+]
