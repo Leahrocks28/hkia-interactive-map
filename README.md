@@ -63,3 +63,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - 39 candidate sites are available as `wiki-stick-2026-*` records in `markers.json`, tagged `historical-map-unverified`. They are approximate and must not be interpreted as 39 guaranteed daily spawns.
 - The prior 13 Apple candidate locations are preserved. Total published candidate pins: 52.
 - Stick source detail: screenshots supplied by the user; [Wiki Stick article](https://hellokittyislandadventure.wiki.gg/wiki/Stick).
+
+## Pineapple screenshot alignment (2026-12-05)
+
+- Seven **Pineapple** candidate pickup sites in Seaside Resort added from the user-supplied 1276×732 map image.
+- SIFT/RANSAC matching against the earlier 1128×660 Stick Seaside Resort image yielded 1775 inliers and translation about (-90.03, -102.02) px, followed by the previously documented Stick-to-overview affine mapping.
+- Pins use IDs `wiki-pineapple-2026-resort-*` and `verification: historical-map-unverified` because image alignment is not direct in-game confirmation.
+- Published database now has 59 total candidate pins: 13 Apple, 39 Stick, 7 Pineapple.
