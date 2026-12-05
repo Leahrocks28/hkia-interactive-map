@@ -11,7 +11,7 @@ Fan-made interactive map and material checklist for **Hello Kitty Island Adventu
 - Daily material catalog with basic regional hints, searchable editor, draggable markers.
 - Collected/uncollected tracking, filters, and daily reset at midnight in `America/Denver`.
 - Export/import local marker positions using JSON.
-- Shared public marker database in `markers.json` (currently empty, pending verified coordinates).
+- Shared public marker database in `markers.json`, currently containing seven **unverified historical Apple estimates** from a 2024 fan map.
 
 ## Editing markers
 
@@ -25,7 +25,7 @@ Fan-made interactive map and material checklist for **Hello Kitty Island Adventu
 
 ## Data accuracy
 
-The material picker includes a starter catalog plus 40 sourced resource-by-region entries from `resource-locations.json`. Some names overlap across islands, and the guide is **not yet exhaustive**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. No coordinates have been fabricated: the shared `markers.json` is currently `[]`.
+The material picker includes a starter catalog plus 40 sourced resource-by-region entries from `resource-locations.json`. Some names overlap across islands, and the guide is **not yet exhaustive**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. Seven Apple candidate locations were visually identified on the 2024 Hachi / @lsonus resource image supplied in the conversation, geometrically aligned to a screenshot of the current island image, and stored as `historical-map-unverified`. They are approximate and must be checked in-game; the remaining material coordinates are not yet populated.
 
 Reference: [Official wiki — Materials](https://hellokittyislandadventure.wiki.gg/wiki/Materials) and [Game Mechanics](https://hellokittyislandadventure.wiki.gg/wiki/Game_Mechanics). Materials can accumulate for up to three days. Daily reset is based on the game's Mountain Time clock.
 
@@ -40,4 +40,4 @@ This is an unofficial fan project. Game artwork belongs to its respective owners
 
 ## Coordinate research status (2026-12-05)
 
-Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. Therefore `markers.json` remains empty until pins can be aligned and checked — no invented exact locations.
+Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. A geometric alignment of the user-supplied Hachi 2024 map to the site's Friendship Island map screenshot enabled the first seven *approximate* Apple markers. They are explicitly marked as historical and unverified, not precise in-game spawn locations. Many other tiny symbols on the 2024 map were not reliable enough to classify.
