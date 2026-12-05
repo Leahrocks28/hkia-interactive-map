@@ -406,5 +406,15 @@
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Starfish",
     "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Starfish",
     "mappingStatus": "21 candidate locations from annotated screenshot; not in-game verified"
+  },
+  {
+    "name": "Coral Milk",
+    "island": "Friendship Island",
+    "area": "Rainbow Reef (underwater)",
+    "daily": null,
+    "precision": "image-aligned-candidates",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Coral_Milk",
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Coral_Milk",
+    "mappingStatus": "20 candidate pickup locations aligned from user-supplied illustrated Coral Milk map; not in-game verified"
   }
 ]
