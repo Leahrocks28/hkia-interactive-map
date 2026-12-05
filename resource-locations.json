@@ -42,12 +42,12 @@
   {
     "name": "Sand Dollar",
     "island": "Friendship Island",
-    "area": "Seaside Resort and beaches around Friendship Island",
+    "area": "Seaside Resort; Spooky Swamp; Gemstone Mountain; Mount Hothead",
     "daily": 50,
-    "precision": "region-only",
+    "precision": "image-aligned-candidates",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources",
     "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Sand_Dollar",
-    "mappingStatus": "individual point coordinates not verified"
+    "mappingStatus": "87 candidate points: 53 Seaside Resort, 13 Spooky Swamp, 13 Gemstone Mountain, 8 Mount Hothead; all screenshot-derived and not in-game verified. Mount Hothead has lower registration certainty."
   },
   {
     "name": "Stick",
