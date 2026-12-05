@@ -94,3 +94,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Source-map candidate locations are tagged `historical-map-unverified`, not guaranteed daily spawn sites.
 - Trash is **distinct from Seashell**, which remains 54 candidate points.
 - Published marker database: 149 candidate pins total (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash).
+
+## Chocolate Coin (2026-12-05)
+
+- 17 Chocolate Coin candidate locations around the Rainbow Reef sunken ship transcribed from the user-supplied 596×526 annotated map.
+- SIFT/RANSAC image registration against the previously supplied Seashell map screenshot produced 186 inlier matches, then the existing overview transformation was used to project the icon locations into the Friendship Island image.
+- All records are `wiki-chocolate-coin-2026-reef-*`, marked `historical-map-unverified`, and represent possible collection sites rather than confirmed daily spawns.
+- The shared database contains **166 markers** total (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin).
