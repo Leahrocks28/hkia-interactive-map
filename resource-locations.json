@@ -2,11 +2,12 @@
   {
     "name": "Coconut",
     "island": "Friendship Island",
-    "area": "Seaside Resort; Spooky Swamp beaches; Gemstone Mountain beaches and Oasis",
+    "area": "Seaside Resort; Spooky Swamp; Gemstone Mountain",
     "daily": 29,
-    "precision": "region-only",
+    "precision": "image-aligned-candidates",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources",
-    "mappingStatus": "regional location only; point coordinates not verified"
+    "mappingStatus": "33 candidate locations aligned from 3 user-supplied screenshots: Resort 10, Swamp 4, Gemstone Mountain 19; not yet confirmed in-game",
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Coconut"
   },
   {
     "name": "Lotus Blossom",
