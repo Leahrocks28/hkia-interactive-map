@@ -78,3 +78,11 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - SIFT/RANSAC alignment against the Seaside Resort Stick image yielded 143 inliers; affine mapping to the overall Friendship Island crop used the existing Stick alignment.
 - All 54 points are `historical-map-unverified`, with IDs `wiki-seashell-2026-reef-*`. Their positions are estimates based on a map illustration, not confirmed in-game spawns.
 - Published marker database: 13 Apple + 39 Stick + 7 Pineapple + 54 Seashell = **113 total** candidate markers.
+
+## Box Clam (2026-12-05)
+
+- 12 Box Clam candidate pickup locations in Rainbow Reef mapped from the user-supplied annotated 1024 × 876 image.
+- SIFT/RANSAC alignment against the previously supplied Seashell map screenshot resulted in 4022 inlier matches, then coordinates were transferred to the full-island overview using the existing alignment matrices.
+- Records are `wiki-box-clam-2026-reef-*` with `verification: historical-map-unverified`, because the positions are screenshot-derived rather than confirmed in game.
+- Daily quantity is intentionally unspecified in the regional guide until it can be verified.
+- Shared marker database now contains 125 total candidate points (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam).
