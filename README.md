@@ -136,3 +136,11 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - Icon filenames match the [Official HKIA Wiki Item Icons category](https://hellokittyislandadventure.wiki.gg/wiki/Category:Item_Icons) and use Wiki's `Special:Redirect/file/<filename>` endpoint. Image files are loaded remotely; **they are not bundled in the repository**, and loading depends on the Wiki's availability and hotlink policy.
 - If an image fails to load, its familiar emoji placeholder is shown. Browser testing of these remote image endpoints is still needed.
 - Game icon artwork belongs to the corresponding rights holders; check redistribution terms before self-hosting any assets.
+
+## Coconut screenshot alignment (2026-12-05)
+
+- **33 Coconut candidate pickup locations** added from three user-supplied annotated maps: 10 in Seaside Resort, 4 in Spooky Swamp, and 19 in Gemstone Mountain. An earlier estimate of 36 was a miscount; 33 distinct visible pins were transcribed and published.
+- Screenshots were aligned using SIFT feature matching and RANSAC affine image registration against earlier mapped Stick/Lotus Blossom screenshots. Coordinates were converted to normalized Friendship Island map positions.
+- Coconut sites are flagged `historical-map-unverified`, representing approximate candidate pickup locations rather than confirmed daily spawns.
+- Coconut now has an in-game item icon loaded from Wiki where available, with emoji fallback.
+- Current shared marker database total: **272** candidate pins across 12 material types.
