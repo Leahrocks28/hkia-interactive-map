@@ -41,3 +41,7 @@ This is an unofficial fan project. Game artwork belongs to its respective owners
 ## Coordinate research status (2026-12-05)
 
 Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. A geometric alignment of the user-supplied Hachi 2024 map to the site's Friendship Island map screenshot enabled the first seven *approximate* Apple markers. They are explicitly marked as historical and unverified, not precise in-game spawn locations. Many other tiny symbols on the 2024 map were not reliable enough to classify.
+
+## Historical pins and verification
+
+Unverified historical locations are hidden by default. Check **Show unverified 2024 pins** to review them; they are not reliable daily-spawn guarantees. In editor mode, drag a location if needed and use **Confirm in game** to change its local verification flag after direct observation. This confirmation is local only until you export and publish your marker JSON. The Apple locations remain **unverified** in the shared database, pending current-game verification.
