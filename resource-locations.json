@@ -33,10 +33,10 @@
     "island": "Friendship Island",
     "area": "Seaside Resort",
     "daily": 7,
-    "precision": "region-only",
+    "precision": "image-aligned-candidates",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources",
-    "detailedMapPage": "https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/",
-    "mappingStatus": "individual point coordinates not verified"
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Rubber",
+    "mappingStatus": "12 candidate locations aligned from user-supplied Rubber screenshot; not confirmed in current game"
   },
   {
     "name": "Sand Dollar",
