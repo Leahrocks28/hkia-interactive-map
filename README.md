@@ -11,7 +11,7 @@ Fan-made interactive map and material checklist for **Hello Kitty Island Adventu
 - Daily material catalog with basic regional hints, searchable editor, draggable markers.
 - Collected/uncollected tracking, filters, and daily reset at midnight in `America/Denver`.
 - Export/import local marker positions using JSON.
-- Shared public marker database in `markers.json`, currently containing seven **unverified historical Apple estimates** from a 2024 fan map.
+- Shared public marker database in `markers.json`, currently containing 13 **unverified Apple candidate spawn sites** from a 2024 fan map.
 
 ## Editing markers
 
@@ -25,7 +25,7 @@ Fan-made interactive map and material checklist for **Hello Kitty Island Adventu
 
 ## Data accuracy
 
-The material picker includes a starter catalog plus 40 sourced resource-by-region entries from `resource-locations.json`. Some names overlap across islands, and the guide is **not yet exhaustive**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. Seven Apple candidate locations were visually identified on the 2024 Hachi / @lsonus resource image supplied in the conversation, geometrically aligned to a screenshot of the current island image, and stored as `historical-map-unverified`. They are approximate and must be checked in-game; the remaining material coordinates are not yet populated.
+The material picker includes a starter catalog plus 40 sourced resource-by-region entries from `resource-locations.json`. Some names overlap across islands, and the guide is **not yet exhaustive**. Regional descriptions are broad hints, not confirmed individual spawn coordinates. The icons currently displayed are emoji placeholders, not original in-game assets. 13 Apple candidate locations were extracted from the user-supplied detailed Wiki Apple screenshot on December 5, 2026 and aligned to the full Friendship Island map with separate horizontal and vertical scale corrections. They are stored as `historical-map-unverified`. They are approximate and must be checked in-game; the remaining material coordinates are not yet populated.
 
 Reference: [Official wiki — Materials](https://hellokittyislandadventure.wiki.gg/wiki/Materials) and [Game Mechanics](https://hellokittyislandadventure.wiki.gg/wiki/Game_Mechanics). Materials can accumulate for up to three days. Daily reset is based on the game's Mountain Time clock.
 
@@ -40,8 +40,17 @@ This is an unofficial fan project. Game artwork belongs to its respective owners
 
 ## Coordinate research status (2026-12-05)
 
-Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. A geometric alignment of the user-supplied Hachi 2024 map to the site's Friendship Island map screenshot enabled the first seven *approximate* Apple markers. They are explicitly marked as historical and unverified, not precise in-game spawn locations. Many other tiny symbols on the 2024 map were not reliable enough to classify.
+Public sources such as the [Wiki Materials list](https://hellokittyislandadventure.wiki.gg/wiki/Resources) provide regional locations and collection limits, but not individual per-pickup normalized map coordinates. [GamesRadar Rubber guide](https://www.gamesradar.com/games/adventure/hello-kitty-island-adventure-rubber/) includes a map image with rubber locations, but that image has not yet been registered to this repository's full Friendship Island map. MapGenie's data was not accessible for verified coordinate export. A geometric alignment of the user-supplied detailed Wiki Apple image to the site's Friendship Island screenshot was used to replace seven incorrect historical points with 13 better-aligned *approximate* candidate sites. They are explicitly marked as historical and unverified, not precise in-game spawn locations. Many other tiny symbols on the 2024 map were not reliable enough to classify.
 
 ## Historical pins and verification
 
-Unverified historical locations are hidden by default. Check **Show unverified 2024 pins** to review them; they are not reliable daily-spawn guarantees. In editor mode, drag a location if needed and use **Confirm in game** to change its local verification flag after direct observation. This confirmation is local only until you export and publish your marker JSON. The Apple locations remain **unverified** in the shared database, pending current-game verification.
+Unverified candidate locations are hidden by default. Check **Show unverified map pins** to review them; they are not reliable daily-spawn guarantees. In editor mode, drag a location if needed and use **Confirm in game** to change its local verification flag after direct observation. This confirmation is local only until you export and publish your marker JSON. The 13 Apple locations remain **unverified** in the shared database, pending current-game verification.
+
+## Detailed Wiki Apple image alignment (2026-12-05)
+
+- Source: a 750 × 1286 screenshot of the Apple spawn-map from the game's Wiki supplied by the user.
+- Approximate reference mapping to the 813 × 625 screenshot crop of `maps/friendship-island.png`: `x_ref = 564 + 0.26*x_source`, `y_ref = 261 + 0.18*y_source`.
+- Normalized pins: `x = x_ref / 813`, `y = 1 - y_ref / 625`.
+- 13 candidates added. These denote *possible spawn sites*, not the daily total (the Wiki lists 7/day for Apple).
+- Previous `guide2024-apple-*` records are removed from local browser data on the next sync unless individually marked confirmed; those records were based on a misaligned map.
+- The regional guide `resource-locations.json` now links to per-material reference pages where found, but other materials have not yet been individually georeferenced.
