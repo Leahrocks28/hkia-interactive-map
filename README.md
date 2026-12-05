@@ -101,3 +101,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - SIFT/RANSAC image registration against the previously supplied Seashell map screenshot produced 186 inlier matches, then the existing overview transformation was used to project the icon locations into the Friendship Island image.
 - All records are `wiki-chocolate-coin-2026-reef-*`, marked `historical-map-unverified`, and represent possible collection sites rather than confirmed daily spawns.
 - The shared database contains **166 markers** total (13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin).
+
+## Starfish map alignment (2026-12-05)
+
+- 21 **Starfish** candidate pickup sites in Rainbow Reef mapped from the user-supplied 800×854 annotated image.
+- SIFT/RANSAC alignment against the previously supplied Seashell map screenshot yielded 2948 inlier matches, then its established alignment through the Stick screenshot to the overall Friendship Island crop was applied.
+- Candidate centers were checked visually against the overview. Records `wiki-starfish-2026-reef-*` use `verification: historical-map-unverified`, not guaranteed daily availability.
+- Shared marker database now contains **187 candidate markers**: 13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin, 21 Starfish.
