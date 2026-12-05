@@ -115,3 +115,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - SIFT/RANSAC alignment against the previously supplied Seashell map screenshot gave 238 inlier matches, with an approximately 1.0804× scale; the established Seashell → Stick → Friendship Island overview matrices were applied to normalize the coordinates.
 - Coordinates were previewed against the island overview before publication. Entries `wiki-coral-milk-2026-reef-*` remain `historical-map-unverified`, not guaranteed daily spawns.
 - The shared marker database now contains **207 candidate pins**: 13 Apple, 39 Stick, 7 Pineapple, 54 Seashell, 12 Box Clam, 24 Trash, 17 Chocolate Coin, 21 Starfish, and 20 Coral Milk.
+
+## Lotus Blossom screenshot alignment (2026-12-05)
+
+- **5 potential Lotus Blossom pickups in Seaside Resort** and **15 in Spooky Swamp** were transcribed from two user-supplied annotated screenshots (1182×612 and 800×1225 pixels).
+- Screenshots were independently aligned against the existing Friendship Island overview crop (813×626 pixels) with SIFT/RANSAC full affine transforms, incorporating distinct horizontal and vertical scales. Landmark alignment was inspected using overlays before marker upload.
+- 20 published records use IDs `wiki-lotus-blossom-2026-resort-*` and `wiki-lotus-blossom-2026-swamp-*`, with `verification: historical-map-unverified`. They indicate candidate locations and should not be read as a guaranteed daily quantity.
+- The marker database now contains **227 candidate pins** across 10 named materials.
