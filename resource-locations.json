@@ -367,5 +367,15 @@
     "precision": "region-only",
     "source": "https://hellokittyislandadventure.wiki.gg/wiki/Resources",
     "mappingStatus": "regional location only; point coordinates not verified"
+  },
+  {
+    "name": "Box Clam",
+    "island": "Friendship Island",
+    "area": "Rainbow Reef (underwater)",
+    "daily": null,
+    "precision": "image-aligned-candidates",
+    "source": "https://hellokittyislandadventure.wiki.gg/wiki/Box_Clam",
+    "detailedMapPage": "https://hellokittyislandadventure.wiki.gg/wiki/Box_Clam",
+    "mappingStatus": "12 candidate pickup locations transferred from user-supplied annotated map; not in-game verified"
   }
 ]
