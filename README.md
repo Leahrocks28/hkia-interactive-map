@@ -129,3 +129,10 @@ Unverified source-map candidate locations are visible by default. Toggle **Show 
 - The image was registered against the previously supplied Lotus Blossom Seaside Resort screenshot with 2696 SIFT/RANSAC inlier feature matches. The resulting near-identity transform (approximately -6 px horizontally and +16 px vertically) was composed with the established Lotus-to-Friendship Island overview affine matrix.
 - All 12 points were visually checked against the island overview; they remain `historical-map-unverified` candidate spots, not guaranteed spawns each day.
 - Candidate marker count: **239** across 11 materials.
+
+## In-game item icons (2026-12-05)
+
+- The site now attempts to show original in-game item icons for the 11 mapped resource types (Stick, Apple, Pineapple, Seashell, Box Clam, Trash, Chocolate Coin, Starfish, Coral Milk, Lotus Blossom, Rubber) in map markers, the materials filter, and the editor picker.
+- Icon filenames match the [Official HKIA Wiki Item Icons category](https://hellokittyislandadventure.wiki.gg/wiki/Category:Item_Icons) and use Wiki's `Special:Redirect/file/<filename>` endpoint. Image files are loaded remotely; **they are not bundled in the repository**, and loading depends on the Wiki's availability and hotlink policy.
+- If an image fails to load, its familiar emoji placeholder is shown. Browser testing of these remote image endpoints is still needed.
+- Game icon artwork belongs to the corresponding rights holders; check redistribution terms before self-hosting any assets.
